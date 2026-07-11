@@ -1,0 +1,32 @@
+{
+  "name": "yt-playlist-remember-ext",
+  "version": "0.1.0",
+  "description": "firefox extension",
+  "keywords": [
+    "firefox"
+  ],
+  "homepage": "https://github.com/Sarverott/yt-playlist-remember-ext#readme",
+  "bugs": {
+    "url": "https://github.com/Sarverott/yt-playlist-remember-ext/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Sarverott/yt-playlist-remember-ext.git"
+  },
+  "license": "MIT",
+  "author": "Sett Sarverott A.A.B.",
+  "type": "commonjs",
+  "main": "src/index.js",
+  "scripts": {
+    "test": "vitest",
+    "prepare": "husky"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "^2.5.3",
+    "@go-task/cli": "^3.50.0",
+    "husky": "^9.1.7",
+    "octokit": "^5.0.5",
+    "vitest": "^4.1.10",
+    "web-ext": "^10.5.0"
+  }
+}
